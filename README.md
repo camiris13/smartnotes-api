@@ -18,3 +18,7 @@ cp .env.example .env
 npm install
 npm start
 ```
+
+## Descrição
+
+API para gerenciamento de notas pessoais.
