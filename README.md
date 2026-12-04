@@ -21,4 +21,4 @@ npm start
 
 ## Descrição
 
-API para gerenciamento de notas pessoais.
+API REST para gerenciamento, criação e organização de notas pessoais.
