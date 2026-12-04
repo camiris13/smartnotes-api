@@ -1,9 +1,8 @@
-import { Router, type Request, type Response } from 'express';
+import { Router } from 'express';
+import v1Router from './v1Router.js';
 
 const router = Router();
 
-router.get('/', (req: Request, res: Response) => {
-  res.send('Hello world!');
-});
+router.use('/v1', v1Router);
 
 export default router;
