@@ -9,10 +9,41 @@ on:
 
 jobs:
   testes:
-    runs-on: ubuntu-latest
+    name: Testes (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
     steps:
       - name: Baixa o código
         uses: actions/checkout@v4
 
-      - name: Roda os testes (Docker Compose + Vitest)
-        run: docker compose -f compose.test.yml run --rm tests
+      - name: Roda os testes no Docker Compose (somente Linux)
+        if: runner.os == 'Linux'
+        run: |
+          mkdir -p test-results
+          docker compose -f compose.test.yml run --rm tests
+
+      - name: Configura o Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instala as dependências
+        run: npm ci
+
+      - name: Roda os testes com Vitest
+        run: npm test -- --reporter=default --reporter=junit --outputFile.junit=test-results/junit.xml
+
+      - name: Envia os relatórios de erro
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorios-de-erro-${{ matrix.os }}
+          path: test-results/
+          if-no-files-found: warn
