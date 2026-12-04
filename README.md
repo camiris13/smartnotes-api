@@ -171,3 +171,4 @@ O script lê `.git-config` (somente nome e e-mail) e grava `user.name`,
 - A versão do Prisma é a `6.19.2`, indicada nos slides (`prisma init` com
   `datasource-provider mysql`).
 Teste
+A
