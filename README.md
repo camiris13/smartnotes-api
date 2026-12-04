@@ -18,3 +18,7 @@ cp .env.example .env
 npm install
 npm start
 ```
+
+## Descrição
+
+API REST para criação e organização de notas pessoais.
