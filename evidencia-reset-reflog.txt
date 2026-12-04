@@ -1,4 +1,5 @@
-* 23dde44 (HEAD -> recuperacao) D
+* 25fe241 (HEAD -> recuperacao) Practice git reset and reflog
+* 23dde44 D
 * 546aed5 (feat/morgan) C
 * a084096 B
 * 8385939 A
@@ -126,13 +127,13 @@
 * 5c08ac5 feat: adiciona servidor Hello World com Express e TypeScript
 * 8dc9161 chore: instala Express e TypeScript e configura o tsconfig
 * 7eb52ab chore: configura projeto e identidade do Git
-23dde44 HEAD@{0}: checkout: moving from feat/morgan to recuperacao
-546aed5 HEAD@{1}: reset: moving to HEAD~1
-23dde44 HEAD@{2}: reset: moving to 23dde44
-546aed5 HEAD@{3}: reset: moving to HEAD~1
-23dde44 HEAD@{4}: reset: moving to 23dde44
-546aed5 HEAD@{5}: reset: moving to HEAD~1
-23dde44 HEAD@{6}: reset: moving to 23dde44
-546aed5 HEAD@{7}: reset: moving to 546aed5
-23dde44 HEAD@{8}: commit: D
-546aed5 HEAD@{9}: commit: C
+25fe241 HEAD@{0}: reset: moving to HEAD~1
+6568c8c HEAD@{1}: reset: moving to 6568c8c
+25fe241 HEAD@{2}: reset: moving to HEAD~1
+6568c8c HEAD@{3}: reset: moving to 6568c8c
+25fe241 HEAD@{4}: reset: moving to HEAD~1
+6568c8c HEAD@{5}: reset: moving to 6568c8c
+25fe241 HEAD@{6}: reset: moving to 25fe241
+6568c8c HEAD@{7}: commit: D
+25fe241 HEAD@{8}: commit: Practice git reset and reflog
+23dde44 HEAD@{9}: checkout: moving from feat/morgan to recuperacao
