@@ -1,0 +1,2 @@
+# Garante finais de linha LF (necessário para scripts bash em máquinas Windows)
+* text=auto eol=lf
