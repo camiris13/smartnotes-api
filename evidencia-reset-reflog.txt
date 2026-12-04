@@ -1,0 +1,138 @@
+* 23dde44 (HEAD -> recuperacao) D
+* 546aed5 (feat/morgan) C
+* a084096 B
+* 8385939 A
+* 8589217 Practice git restore
+* 0d23dfa (origin/main, main) feat: adiciona o Morgan para registrar as requisições HTTP
+| * a320659 (origin/feat/morgan) feat: adiciona o Morgan para registrar as requisições HTTP
+|/  
+*   27cb54b Merge pull request #9 from camiris13/feat/helmet
+|\  
+| | *   12adff7 (origin/chore/docker-compose) Merge pull request #8 from camiris13/main
+| | |\  
+| |_|/  
+|/| |   
+* | |   5bcec31 Merge pull request #6 from camiris13/chore/docker-compose
+|\ \ \  
+| | | * c52970c Merge pull request #7 from camiris13/feat/helmet
+| | |/| 
+| |/|/  
+| | * b311a2c (origin/feat/helmet) feat: adiciona o Helmet para proteger os cabeçalhos HTTP
+| |/  
+| | *   8dae279 (origin/chore/lockfile) Merge pull request #5 from camiris13/chore/docker-compose
+| | |\  
+| | |/  
+| |/|   
+| * | ed6c3be Merge pull request #4 from camiris13/chore/lockfile
+| |\| 
+| | *   e4a1b0a Merge pull request #3 from camiris13/chore/docker-compose
+| | |\  
+| | |/  
+| |/|   
+| * | 3ae6ea8 Merge pull request #1 from camiris13/chore/lockfile
+| |\| 
+| | * 7fbb53c (chore/lockfile) chore: adiciona o package-lock.json
+| |/  
+|/|   
+* |   1f50cf8 Merge branch 'docs/readme-configuration'
+|\ \  
+| * | 85ce7f8 (origin/docs/readme-configuration, docs/readme-configuration) docs: documenta itens de configuração, fluxo de trabalho, CI e Docker no README
+|/ /  
+* |   f404d67 Merge branch 'chore/issue-templates'
+|\ \  
+| * | 9eeca19 (origin/chore/issue-templates, chore/issue-templates) docs: adiciona o template de pull request
+| * | 5bf441a docs: adiciona templates de bug report e feature request em português
+|/ /  
+* |   fcface9 Merge branch 'ci/build-artifact'
+|\ \  
+| * | ce92c10 (origin/ci/build-artifact, ci/build-artifact) ci: adiciona workflow que gera o build e o publica como artefato
+|/ /  
+* |   ae2b1a5 Merge branch 'ci/tests-workflow'
+|\ \  
+| * | 645700d (origin/ci/tests-workflow, ci/tests-workflow) ci: roda os testes em Ubuntu e Windows e gera artefato com os relatórios de erro
+| * | 872e449 ci: restringe os testes a pull requests abertos ou reabertos que alterem src
+| * | f8e737c ci: adiciona workflow que testa calcularDesconto com Docker Compose e Vitest
+| * | a854cf6 chore: adiciona compose.test.yml para rodar os testes no stage tests
+|/ /  
+* |   76cb992 Merge branch 'ci/quality-workflow'
+|\ \  
+| * | cbe075b (origin/ci/quality-workflow, ci/quality-workflow) ci: adiciona workflow de typecheck, ESLint e Prettier em pull requests para a main
+|/ /  
+* |   b78d18b Merge branch 'ci/hello-workflow'
+|\ \  
+| | *   3b028ad Merge pull request #2 from camiris13/ci/hello-workflow
+| | |\  
+| | |/  
+| |/|   
+| * | 0f9351d (origin/ci/hello-workflow, ci/hello-workflow) ci: adiciona workflow que imprime o nome do aluno
+|/ /  
+* | 06d82d7 Merge branch 'chore/docker-compose'
+|\| 
+| * 44ef048 (chore/docker-compose) chore: adiciona o serviço phpmyadmin conectado ao db
+| * 84139c2 chore: adiciona o serviço api ao compose.yml com healthcheck em /health
+| * 6cb4fe7 chore: adiciona o serviço db (MySQL 8.4) ao compose.yml
+| * eaf417c feat: adiciona a rota /health para o healthcheck do container
+| * c5439d4 chore: adiciona as variáveis do Docker Compose ao .env.example
+|/  
+*   7ee58f0 Merge branch 'chore/dockerfile'
+|\  
+| * db888d2 (origin/chore/dockerfile, chore/dockerfile) chore: adiciona o .dockerignore
+| * 66959af chore: adiciona o Dockerfile multi-stage (build, production, development e tests)
+|/  
+*   c42c06e Merge branch 'feat/calcular-desconto'
+|\  
+| * 4cf756a (origin/feat/calcular-desconto, feat/calcular-desconto) test: adiciona os testes da validação de notas
+| * 279632f test: adiciona os testes da função calcularDesconto
+| * 4ade8b6 feat: implementa a função calcularDesconto
+| * 34d801e chore: instala o Vitest e adiciona o script de testes
+|/  
+*   17f009c Merge branch 'feat/create-note-resource'
+|\  
+| * a3f05d0 (origin/feat/create-note-resource, feat/create-note-resource) feat: habilita o parse de JSON no corpo das requisições
+| * 12035b4 feat: registra as rotas de notas sob o prefixo /v1
+| * b2be87e feat: adiciona o controlador de notas (listar, criar e remover)
+| * f6dc064 feat: adiciona o serviço de notas (listar, buscar, criar e remover)
+| * 8f0402c feat: adiciona a validação do corpo das requisições de notas com zod
+| * b9c9487 feat: adiciona os DTOs do recurso note
+|/  
+*   5f43dd0 Merge branch 'chore/prisma-orm'
+|\  
+| * 17212f7 (origin/chore/prisma-orm, chore/prisma-orm) feat: adiciona a migration que cria a tabela notes
+| * 7baf703 feat: adiciona o modelo Note ao schema do Prisma
+| * eef7603 chore: inicializa o Prisma com provider mysql e DATABASE_URL
+| * 388258e chore: instala o Prisma 6.19.2 e o Prisma Client
+|/  
+*   a5d314b Merge branch 'feat/router'
+|\  
+| * af5bde6 (origin/feat/router, feat/router) docs: descreve a API REST na seção Descrição do README
+| * 5e6471c feat: move as rotas da API para src/router/router.ts
+* | 87ba50d (origin/docs/update, docs/update) docs: adiciona a seção Descrição ao README
+|/  
+*   61eb2d9 Merge branch 'chore/prettier'
+|\  
+| * a48bc84 (origin/chore/prettier, chore/prettier) style: formata o código existente com o Prettier
+| * aaa6c64 chore: adiciona os scripts format e format:check
+| * a87102c chore: configura o Prettier com .prettierrc e .prettierignore
+| * 63d57d8 chore: instala o Prettier
+* | 708d5e5 docs: descreve a stack e como executar o projeto no README
+|/  
+* 7ca6039 (origin/chore/eslint, chore/eslint) chore: adiciona os scripts lint e lint:fix
+* eaeaea7 chore: configura o ESLint para analisar apenas o diretório src
+* c9eb1ff chore: instala o ESLint e o typescript-eslint
+* a255939 chore: ignora o .env no Git e adiciona o modelo .env.example
+* 88fd57b feat: valida as variáveis de ambiente com envalid em getEnv.ts
+* 61a8c1a feat: carrega a porta do servidor de variáveis de ambiente com dotenv
+* dcb18c1 docs: adiciona README.md do projeto
+* 5c08ac5 feat: adiciona servidor Hello World com Express e TypeScript
+* 8dc9161 chore: instala Express e TypeScript e configura o tsconfig
+* 7eb52ab chore: configura projeto e identidade do Git
+23dde44 HEAD@{0}: checkout: moving from feat/morgan to recuperacao
+546aed5 HEAD@{1}: reset: moving to HEAD~1
+23dde44 HEAD@{2}: reset: moving to 23dde44
+546aed5 HEAD@{3}: reset: moving to HEAD~1
+23dde44 HEAD@{4}: reset: moving to 23dde44
+546aed5 HEAD@{5}: reset: moving to HEAD~1
+23dde44 HEAD@{6}: reset: moving to 23dde44
+546aed5 HEAD@{7}: reset: moving to 546aed5
+23dde44 HEAD@{8}: commit: D
+546aed5 HEAD@{9}: commit: C
