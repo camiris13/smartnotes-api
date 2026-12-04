@@ -47,4 +47,18 @@ async function remove(req: Request, res: Response) {
   }
 }
 
-export default { index, create, remove };
+async function read(req: Request, res: Response) {
+  const id = String(req.params.id);
+  try {
+    const note = await getNoteById(id);
+    if (!note) {
+      res.status(404).json({ message: 'Nota não encontrada.' });
+      return;
+    }
+    res.status(200).json(note);
+  } catch {
+    internalError(res);
+  }
+}
+
+export default { index, create, read, remove };
