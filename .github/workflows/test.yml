@@ -1,0 +1,15 @@
+name: Testes
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixa o código
+        uses: actions/checkout@v4
+
+      - name: Roda os testes (Docker Compose + Vitest)
+        run: docker compose -f compose.test.yml run --rm tests
