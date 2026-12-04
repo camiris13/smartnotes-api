@@ -1,0 +1,13 @@
+name: Hello
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Imprime o nome do aluno
+        run: echo "Olá! Meu nome é Íris Camille Esteves Guimarães."
