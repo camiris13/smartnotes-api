@@ -173,3 +173,4 @@ O script lê `.git-config` (somente nome e e-mail) e grava `user.name`,
 Teste
 A
 B
+C
