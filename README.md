@@ -172,3 +172,4 @@ O script lê `.git-config` (somente nome e e-mail) e grava `user.name`,
   `datasource-provider mysql`).
 Teste
 A
+B
