@@ -4,7 +4,22 @@
   "description": "API REST de gerenciamento de notas pessoais (SmartNotes) - Gerência de Configuração, UFAM",
   "private": true,
   "scripts": {
-    "git-config": "bash scripts/git-config.sh"
+    "git-config": "bash scripts/git-config.sh",
+    "start": "tsx watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start:prod": "node dist/index.js"
   },
-  "license": "ISC"
+  "license": "ISC",
+  "type": "module",
+  "main": "dist/index.js",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^6.0.3"
+  }
 }
