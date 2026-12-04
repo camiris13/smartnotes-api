@@ -1,0 +1,10 @@
+# Executa a suíte de testes no stage "tests" do Dockerfile:
+#   docker compose -f compose.test.yml run --rm tests
+services:
+  tests:
+    build:
+      context: .
+      target: tests
+    command: npm test
+    volumes:
+      - ./test-results:/app/test-results
