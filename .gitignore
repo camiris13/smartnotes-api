@@ -1,0 +1,17 @@
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Node files
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+dist/
+build/
+
+# Test reports
+coverage/
+test-results/
