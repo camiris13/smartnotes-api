@@ -1,0 +1,179 @@
+CORREÇÃO DOS EXERCÍCIOS - GERÊNCIA DE CONFIGURAÇÃO
+Aluno(a): Íris Camille Esteves Guimarães
+
+Nota obtida no trabalho prático (média das notas dos módulos): 8.77
+
+======================================================================
+Controle de Versões com Git
+Média do módulo: 9.57
+======================================================================
+
+Exercício 1
+-----------
+Nota: 10.0
+Critério 1: O projeto Hello World em Express/TypeScript foi criado corretamente.
+Critério 2: O repositório Git foi inicializado e o projeto Hello World foi versionado.
+
+Exercício 2
+-----------
+Nota: 10.0
+Critério 1: O arquivo README.md foi adicionado ao projeto.
+Critério 2: O README.md foi versionado em um commit com mensagem descritiva.
+
+Exercício 3
+-----------
+Nota: 10.0
+Critério 1: O pacote dotenv foi instalado e carregado no projeto.
+Critério 2: A porta do servidor é definida por uma variável de ambiente.
+
+Exercício 4
+-----------
+Nota: 10.0
+Critério 1: O arquivo getEnv.ts valida as variáveis de ambiente corretamente.
+Critério 2: A aplicação recupera as variáveis de ambiente por meio do getEnv.
+
+Exercício 5
+-----------
+Nota: 10.0
+Critério 1: O arquivo .gitignore foi criado e o .env não está versionado.
+Critério 2: O arquivo .env.example foi criado e versionado corretamente.
+
+Exercício 6
+-----------
+Nota: 10.0
+Critério 1: O ESLint foi instalado e configurado no projeto.
+Critério 2: A branch chore/eslint foi criada e integrada à main por fast-forward.
+
+Exercício 7
+-----------
+Nota: 10.0
+Critério 1: O Prettier foi instalado e configurado na branch chore/prettier.
+Critério 2: A branch chore/prettier foi integrada à main por merge commit, após um commit no README.md.
+
+Exercício 8
+-----------
+Nota: 10.0
+Critério 1: As branches docs/update e feat/router foram criadas com as alterações pedidas.
+Critério 2: O conflito no README.md foi provocado e resolvido corretamente com um merge commit.
+
+Exercício 9
+-----------
+Nota: 10.0
+Critério 1: O Helmet foi instalado e configurado no projeto.
+Critério 2: O Helmet foi configurado em um commit da branch feat/helmet.
+
+Exercício 10
+------------
+Nota: 10.0
+Critério 1: A branch feat/helmet foi enviada ao GitHub.
+Critério 2: A branch feat/helmet foi integrada à main por meio de pull request.
+
+Exercício 11
+------------
+Nota: 7.0
+Critério 1: A branch main local foi atualizada com as alterações da main do GitHub.
+Critério 2: Não há evidência de que a main local foi atualizada com git fetch e git merge origin/main.
+
+Exercício 12
+------------
+Nota: 10.0
+Critério 1: O Morgan foi configurado na branch feat/morgan e enviado ao GitHub.
+Critério 2: A branch feat/morgan foi integrada à main com Rebase and merge e a main local foi atualizada.
+
+Exercício 13
+------------
+Nota: 10.0
+Critério 1: O commit Practice git restore foi criado com a alteração no README.md.
+Critério 2: O commit indica que o git restore foi usado corretamente antes do registro da alteração.
+
+Exercício 14
+------------
+Nota: 7.0
+Critério 1: A branch recuperacao foi criada a partir de D, com o commit de evidência, e enviada ao GitHub.
+Critério 2: O arquivo de evidência não comprova a prática de git reset e git reflog.
+
+======================================================================
+Padronização de ambientes com Docker
+Média do módulo: 10.00
+======================================================================
+
+Exercício 1
+-----------
+Nota: 10.0
+Critério 1: O Dockerfile multi-stage foi criado com os estágios build, production, development e tests.
+Critério 2: O arquivo .dockerignore foi criado com as entradas apresentadas nos slides.
+
+Exercício 2
+-----------
+Nota: 10.0
+Critério 1: As variáveis de ambiente e os serviços db e phpmyadmin foram configurados corretamente.
+Critério 2: O serviço api e a rota /health foram configurados corretamente.
+
+======================================================================
+CI/CD Workflows com GitHub Actions
+Média do módulo: 9.50
+======================================================================
+
+Exercício 1
+-----------
+Nota: 10.0
+Critério 1: O workflow foi criado com estrutura válida.
+Critério 2: O workflow imprime o nome do aluno.
+
+Exercício 2
+-----------
+Nota: 10.0
+Critério 1: Os scripts typecheck, lint e format:check foram definidos no package.json.
+Critério 2: O workflow executa TSC, ESLint e Prettier em pull requests para a branch principal.
+
+Exercício 3
+-----------
+Nota: 7.0
+Critério 1: A função calcularDesconto e seus testes com Vitest foram implementados.
+Critério 2: O workflow não executa os testes com Docker Compose e Vitest.
+
+Exercício 4
+-----------
+Nota: 10.0
+Critério 1: O workflow de testes é executado apenas em pull requests abertos ou reabertos para a branch principal.
+Critério 2: O workflow de testes é executado apenas quando há mudanças no diretório src.
+
+Exercício 5
+-----------
+Nota: 10.0
+Critério 1: O workflow gera o build do SmartNotes.
+Critério 2: O build é disponibilizado para download por meio de um artefato.
+
+Exercício 6
+-----------
+Nota: 10.0
+Critério 1: O workflow gera um artefato com os relatórios de erros quando os testes falham.
+Critério 2: Os testes são executados em máquinas Ubuntu e Windows.
+
+======================================================================
+Gerenciamento de Mudanças
+Média do módulo: 6.00
+======================================================================
+
+Exercício 1
+-----------
+Nota: 7.0
+Critério 1: A tag anotada v0.1.0 e a release v0.1.0 foram criadas e publicadas corretamente.
+Critério 2: As perguntas sobre o push da tag e a diferença entre tag e release não foram respondidas corretamente.
+
+Exercício 2
+-----------
+Nota: 10.0
+Critério 1: Os templates bug report e feature request foram criados com todos os campos e orientações.
+Critério 2: Os templates foram testados com a abertura de uma issue de cada tipo.
+
+Exercício 3
+-----------
+Nota: 7.0
+Critério 1: A issue da rota GET /v1/notes/:id foi registrada corretamente e a rota foi implementada.
+Critério 2: A mudança não foi integrada por pull request revisado, com fechamento automático da issue, conforme o enunciado.
+
+Exercício 4
+-----------
+Nota: 0.0
+Feedback: Exercício não feito
